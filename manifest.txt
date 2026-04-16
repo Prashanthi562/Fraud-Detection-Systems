@@ -1,0 +1,41 @@
+### Fraud Detection with AutoEncoder
+
+#### Overview
+The experiment focuses on using the PyOD AutoEncoder model to detect fraudulent credit card transactions. The model leverages anomaly scores to identify potential fraud in a dataset of credit card transactions.
+
+#### Requirements
+- Python 3.x
+- PyOD (for anomaly detection)
+- pandas (for data manipulation)
+- numpy (for numerical operations)
+- matplotlib (for visualization)
+- seaborn (for advanced visualizations)
+- scikit-learn (for data preprocessing and model evaluation)
+
+
+#### Installation
+1. Install Python 3.x.
+2. Install the required libraries using pip
+
+
+Model: PyOD AutoEncoder
+Hyperparameters:
+- Contamination: 0.01
+- Hidden neurons architecture: [64, 32, 32, 64]
+Dataset: Credit Card Fraud Detection (Kaggle)
+Training Data Size: 80%
+Testing Data Size: 20%
+
+Running the application
+1. Load the dataset and preprocess the data.
+2. Split the data into training and testing sets.
+3. Initialize and train the PyOD AutoEncoder model.
+4. Evaluate the model using a confusion matrix and classification report.
+5. Visualize anomaly scores and confusion matrix.
+
+Performance
+- True Positives (Fraudulent transactions correctly identified): 42
+- False Positives (Non-fraudulent transactions misclassified as fraudulent): 542
+- True Negatives (Non-fraudulent transactions correctly identified): 56,322
+- False Negatives (Fraudulent transactions misclassified as non-fraudulent): 56
+
